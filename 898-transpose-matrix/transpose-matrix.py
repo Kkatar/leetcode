@@ -3,7 +3,6 @@ class Solution:
         rows = len(matrix)
         cols = len(matrix[0])
         
-        # Initialize a cols x rows matrix
         result = [[0] * rows for _ in range(cols)]
         
         for i in range(rows):
